@@ -1,0 +1,7 @@
+Paseo Lacustre Lago Llanquihue;Llanquihue;18000
+Ruta Gastronomica Frutillar;Frutillar;25000
+Excursion Volcan Osorno;Puerto Varas;42000
+City Tour Puerto Varas;Puerto Varas;12000
+Navegacion Isla Huar;Calbuco;30000
+Tour Saltos del Petrohue;Puerto Varas;38000
+Paseo Cultural Frutillar Aleman;Frutillar;15000
